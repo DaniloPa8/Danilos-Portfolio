@@ -1,0 +1,138 @@
+.section {
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.sectionNum {
+  font-family: "DM Mono", monospace;
+  font-size: 0.7rem;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  border: 1px solid var(--border);
+}
+
+.grid + .grid {
+  margin-top: 1px;
+}
+
+.block {
+  background: var(--surface);
+  padding: 32px;
+}
+
+.blockTitle {
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  color: var(--accent);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.item {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 28px;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.item::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 14px;
+  width: 1px;
+  height: calc(100% + 14px);
+  background: var(--border-light);
+}
+
+.item:last-child::after {
+  display: none;
+}
+
+.role {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.org {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.period {
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 0.8rem;
+  color: #888;
+  line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .block {
+    padding: 24px;
+    text-align: center;
+  }
+
+  .header {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .item {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .item::before,
+  .item::after {
+    display: none;
+  }
+}

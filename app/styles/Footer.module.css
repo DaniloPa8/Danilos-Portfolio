@@ -1,0 +1,31 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 48px 0;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .inner {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+.name {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.copy {
+  font-family: "DM Mono", monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
